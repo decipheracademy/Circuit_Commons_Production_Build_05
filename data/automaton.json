@@ -1,0 +1,746 @@
+{
+  "version": "automaton-v1.0",
+  "game": "Automaton Yard",
+  "bands": [
+    "1-2",
+    "3-4",
+    "5-6",
+    "7-8",
+    "9-10",
+    "11-12"
+  ],
+  "levels": [
+    {
+      "id": "A-1-2-1",
+      "band": "1-2",
+      "level": 1,
+      "title": "Junction Bypass",
+      "objective": "Read the blocked cells and route the unit around the first hazard.",
+      "w": 5,
+      "h": 5,
+      "map": [
+        ".....",
+        "..#..",
+        "##..#",
+        "....#",
+        "##..."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 4,
+        "y": 4
+      },
+      "timeLimit": 83,
+      "parCommands": 10,
+      "allowLoops": false,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-1-2-2",
+      "band": "1-2",
+      "level": 2,
+      "title": "Split Route",
+      "objective": "Choose a safe route through the broken service corridor.",
+      "w": 5,
+      "h": 5,
+      "map": [
+        "...#.",
+        "#.##.",
+        "#....",
+        ".#...",
+        "#.#.."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 4,
+        "y": 4
+      },
+      "timeLimit": 83,
+      "parCommands": 11,
+      "allowLoops": false,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-1-2-3",
+      "band": "1-2",
+      "level": 3,
+      "title": "Signal Detour",
+      "objective": "Use turns deliberately to reach the station through the constrained corridor.",
+      "w": 5,
+      "h": 5,
+      "map": [
+        "..##.",
+        "...##",
+        ".#...",
+        "#....",
+        "....."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 4,
+        "y": 4
+      },
+      "timeLimit": 83,
+      "parCommands": 12,
+      "allowLoops": false,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-1-2-4",
+      "band": "1-2",
+      "level": 4,
+      "title": "Final Routing Drill",
+      "objective": "Plan the full route before executing the command sequence.",
+      "w": 5,
+      "h": 5,
+      "map": [
+        ".#...",
+        "...##",
+        "....#",
+        "###..",
+        "...#."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 4,
+        "y": 4
+      },
+      "timeLimit": 83,
+      "parCommands": 13,
+      "allowLoops": false,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-3-4-1",
+      "band": "3-4",
+      "level": 1,
+      "title": "First Command",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 6,
+      "h": 6,
+      "map": [
+        "......",
+        "......",
+        "#.....",
+        "....#.",
+        "......",
+        "......"
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "timeLimit": 97,
+      "parCommands": 11,
+      "allowLoops": false,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-3-4-2",
+      "band": "3-4",
+      "level": 2,
+      "title": "Signal Path",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 6,
+      "h": 6,
+      "map": [
+        "......",
+        "....#.",
+        "...#..",
+        "......",
+        "......",
+        ".#...."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "timeLimit": 97,
+      "parCommands": 11,
+      "allowLoops": false,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-3-4-3",
+      "band": "3-4",
+      "level": 3,
+      "title": "Route Recovery",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 6,
+      "h": 6,
+      "map": [
+        "..#...",
+        "......",
+        "......",
+        "..#...",
+        "...#..",
+        "......"
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "timeLimit": 104,
+      "parCommands": 12,
+      "allowLoops": false,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-3-4-4",
+      "band": "3-4",
+      "level": 4,
+      "title": "Command Override",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 6,
+      "h": 6,
+      "map": [
+        ".##...",
+        "......",
+        "......",
+        "......",
+        "......",
+        ".#...."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "timeLimit": 111,
+      "parCommands": 13,
+      "allowLoops": false,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-5-6-1",
+      "band": "5-6",
+      "level": 1,
+      "title": "First Command",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 6,
+      "h": 6,
+      "map": [
+        "......",
+        "......",
+        ".....#",
+        "......",
+        "##....",
+        "....#."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "timeLimit": 111,
+      "parCommands": 13,
+      "allowLoops": true,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-5-6-2",
+      "band": "5-6",
+      "level": 2,
+      "title": "Signal Path",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 6,
+      "h": 6,
+      "map": [
+        "......",
+        "#.#...",
+        "..#...",
+        "......",
+        "#....#",
+        "......"
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "timeLimit": 104,
+      "parCommands": 12,
+      "allowLoops": true,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-5-6-3",
+      "band": "5-6",
+      "level": 3,
+      "title": "Route Recovery",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 6,
+      "h": 6,
+      "map": [
+        "..#.#.",
+        "#.....",
+        "......",
+        "......",
+        ".#..#.",
+        "......"
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "timeLimit": 111,
+      "parCommands": 13,
+      "allowLoops": true,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-5-6-4",
+      "band": "5-6",
+      "level": 4,
+      "title": "Command Override",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 6,
+      "h": 6,
+      "map": [
+        "......",
+        "......",
+        "..#.#.",
+        "..#.##",
+        "......",
+        "..#..."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 5,
+        "y": 5
+      },
+      "timeLimit": 104,
+      "parCommands": 12,
+      "allowLoops": true,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-7-8-1",
+      "band": "7-8",
+      "level": 1,
+      "title": "First Command",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 7,
+      "h": 7,
+      "map": [
+        ".......",
+        ".......",
+        ".......",
+        ".#..#..",
+        "......#",
+        ".#..#..",
+        "....#.."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 6,
+        "y": 6
+      },
+      "timeLimit": 118,
+      "parCommands": 14,
+      "allowLoops": true,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-7-8-2",
+      "band": "7-8",
+      "level": 2,
+      "title": "Signal Path",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 7,
+      "h": 7,
+      "map": [
+        "......#",
+        ".....##",
+        ".......",
+        "...#...",
+        ".......",
+        "...#.#.",
+        "#......"
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 6,
+        "y": 6
+      },
+      "timeLimit": 118,
+      "parCommands": 14,
+      "allowLoops": true,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-7-8-3",
+      "band": "7-8",
+      "level": 3,
+      "title": "Route Recovery",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 7,
+      "h": 7,
+      "map": [
+        "..#....",
+        ".......",
+        "...#...",
+        "...#.#.",
+        "....#..",
+        "..#.#..",
+        ".#....."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 6,
+        "y": 6
+      },
+      "timeLimit": 125,
+      "parCommands": 15,
+      "allowLoops": true,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-7-8-4",
+      "band": "7-8",
+      "level": 4,
+      "title": "Command Override",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 7,
+      "h": 7,
+      "map": [
+        "...#...",
+        ".....#.",
+        "....#..",
+        "##.....",
+        "##.....",
+        "...#..#",
+        "......."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 6,
+        "y": 6
+      },
+      "timeLimit": 118,
+      "parCommands": 14,
+      "allowLoops": true,
+      "allowConditionals": false
+    },
+    {
+      "id": "A-9-10-1",
+      "band": "9-10",
+      "level": 1,
+      "title": "First Command",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 7,
+      "h": 7,
+      "map": [
+        ".......",
+        ".#.....",
+        "....#.#",
+        "..#....",
+        ".......",
+        ".....#.",
+        "#.#...."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 6,
+        "y": 6
+      },
+      "timeLimit": 118,
+      "parCommands": 14,
+      "allowLoops": true,
+      "allowConditionals": true
+    },
+    {
+      "id": "A-9-10-2",
+      "band": "9-10",
+      "level": 2,
+      "title": "Signal Path",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 7,
+      "h": 7,
+      "map": [
+        "..#...#",
+        "#..#...",
+        ".......",
+        ".#...#.",
+        "#.....#",
+        ".......",
+        ".#....."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 6,
+        "y": 6
+      },
+      "timeLimit": 132,
+      "parCommands": 16,
+      "allowLoops": true,
+      "allowConditionals": true
+    },
+    {
+      "id": "A-9-10-3",
+      "band": "9-10",
+      "level": 3,
+      "title": "Route Recovery",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 7,
+      "h": 7,
+      "map": [
+        ".#.#.#.",
+        "....#..",
+        ".....#.",
+        ".##....",
+        "#.#....",
+        ".....#.",
+        "......."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 6,
+        "y": 6
+      },
+      "timeLimit": 132,
+      "parCommands": 16,
+      "allowLoops": true,
+      "allowConditionals": true
+    },
+    {
+      "id": "A-9-10-4",
+      "band": "9-10",
+      "level": 4,
+      "title": "Command Override",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 7,
+      "h": 7,
+      "map": [
+        ".......",
+        "......#",
+        "##.#...",
+        ".....#.",
+        "#...#..",
+        "###....",
+        "...#.#."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 6,
+        "y": 6
+      },
+      "timeLimit": 125,
+      "parCommands": 15,
+      "allowLoops": true,
+      "allowConditionals": true
+    },
+    {
+      "id": "A-11-12-1",
+      "band": "11-12",
+      "level": 1,
+      "title": "First Command",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 8,
+      "h": 8,
+      "map": [
+        "........",
+        ".....#..",
+        ".#....#.",
+        "..#..#..",
+        "#.#.....",
+        ".....#..",
+        "##......",
+        "#......."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 7,
+        "y": 7
+      },
+      "timeLimit": 125,
+      "parCommands": 15,
+      "allowLoops": true,
+      "allowConditionals": true
+    },
+    {
+      "id": "A-11-12-2",
+      "band": "11-12",
+      "level": 2,
+      "title": "Signal Path",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 8,
+      "h": 8,
+      "map": [
+        "........",
+        "...#..#.",
+        ".......#",
+        "#.#.#.#.",
+        ".#.#....",
+        "........",
+        "..#.....",
+        ".##.#..."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 7,
+        "y": 7
+      },
+      "timeLimit": 132,
+      "parCommands": 16,
+      "allowLoops": true,
+      "allowConditionals": true
+    },
+    {
+      "id": "A-11-12-3",
+      "band": "11-12",
+      "level": 3,
+      "title": "Route Recovery",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 8,
+      "h": 8,
+      "map": [
+        "..###..#",
+        "#.......",
+        "...#..#.",
+        ".#.##..#",
+        "........",
+        "..#.....",
+        ".##.....",
+        ".....#.."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 7,
+        "y": 7
+      },
+      "timeLimit": 153,
+      "parCommands": 19,
+      "allowLoops": true,
+      "allowConditionals": true
+    },
+    {
+      "id": "A-11-12-4",
+      "band": "11-12",
+      "level": 4,
+      "title": "Command Override",
+      "objective": "Program a command sequence that guides the unit to the station.",
+      "w": 8,
+      "h": 8,
+      "map": [
+        "....#..#",
+        "..##.#.#",
+        "..#.#...",
+        ".#...#..",
+        ".##.#...",
+        "......#.",
+        "......#.",
+        ".##....."
+      ],
+      "start": {
+        "x": 0,
+        "y": 0,
+        "dir": 1
+      },
+      "goal": {
+        "x": 7,
+        "y": 7
+      },
+      "timeLimit": 146,
+      "parCommands": 18,
+      "allowLoops": true,
+      "allowConditionals": true
+    }
+  ]
+}

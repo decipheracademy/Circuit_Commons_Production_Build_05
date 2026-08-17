@@ -1,0 +1,126 @@
+{
+  "version": "championship-v1.0",
+  "warehouse": {
+    "id": "CH-WH",
+    "title": "Championship Position",
+    "objective": "Restore the final crate to its station.",
+    "par": 5,
+    "time": 50,
+    "map": [
+      "######",
+      "#T...#",
+      "#....#",
+      "#C.P.#",
+      "#....#",
+      "######"
+    ],
+    "h": 6,
+    "w": 6
+  },
+  "power": {
+    "id": "CH-PL",
+    "title": "Championship Connection",
+    "band": "championship",
+    "level": 1,
+    "rows": 4,
+    "cols": 4,
+    "timeLimit": 66,
+    "solution": [
+      [
+        4,
+        2,
+        14,
+        8
+      ],
+      [
+        5,
+        6,
+        13,
+        4
+      ],
+      [
+        7,
+        9,
+        3,
+        13
+      ],
+      [
+        1,
+        2,
+        10,
+        9
+      ]
+    ],
+    "scramble": [
+      [
+        2,
+        8,
+        11,
+        4
+      ],
+      [
+        10,
+        12,
+        14,
+        4
+      ],
+      [
+        7,
+        9,
+        12,
+        14
+      ],
+      [
+        4,
+        1,
+        5,
+        3
+      ]
+    ],
+    "sources": [
+      {
+        "r": 0,
+        "c": 0,
+        "capacity": 1
+      }
+    ],
+    "targets": [
+      {
+        "r": 3,
+        "c": 3,
+        "load": 1
+      }
+    ],
+    "requiredTargets": 1,
+    "parRotations": 17,
+    "capacityTotal": 1,
+    "totalLoad": 1
+  },
+  "automaton": {
+    "id": "CH-AT",
+    "title": "Championship Core Activation",
+    "objective": "Guide the unit to the core.",
+    "w": 5,
+    "h": 5,
+    "map": [
+      ".....",
+      ".#..#",
+      ".....",
+      "....#",
+      ".#..."
+    ],
+    "start": {
+      "x": 0,
+      "y": 0,
+      "dir": 1
+    },
+    "goal": {
+      "x": 4,
+      "y": 4
+    },
+    "timeLimit": 85,
+    "parCommands": 10,
+    "allowLoops": true,
+    "allowConditionals": true
+  }
+}

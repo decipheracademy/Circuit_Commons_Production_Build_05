@@ -1,0 +1,1 @@
+window.CCStorage={key:"CC_PROD_01",save(s){localStorage.setItem(this.key,JSON.stringify(s))},load(){try{return JSON.parse(localStorage.getItem(this.key))}catch(e){return null}}};

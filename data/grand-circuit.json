@@ -1,0 +1,720 @@
+{
+  "version": "grand-circuit-v1.0",
+  "bands": {
+    "1-2": {
+      "warehouse": {
+        "id": "GC-WH-1-2",
+        "title": "Position Recovery",
+        "objective": "Restore the final crate to its station.",
+        "par": 2,
+        "time": 50,
+        "map": [
+          "#####",
+          "#.CT#",
+          "#P..#",
+          "#...#",
+          "#####"
+        ],
+        "h": 5,
+        "w": 5
+      },
+      "power": {
+        "id": "GC-PL-1-2",
+        "title": "Final Connection",
+        "band": "1-2",
+        "level": 1,
+        "rows": 3,
+        "cols": 3,
+        "timeLimit": 45,
+        "solution": [
+          [
+            6,
+            8,
+            4
+          ],
+          [
+            3,
+            14,
+            9
+          ],
+          [
+            2,
+            11,
+            8
+          ]
+        ],
+        "scramble": [
+          [
+            12,
+            4,
+            2
+          ],
+          [
+            9,
+            13,
+            9
+          ],
+          [
+            4,
+            13,
+            8
+          ]
+        ],
+        "sources": [
+          {
+            "r": 0,
+            "c": 0,
+            "capacity": 1
+          }
+        ],
+        "targets": [
+          {
+            "r": 2,
+            "c": 2,
+            "load": 1
+          }
+        ],
+        "requiredTargets": 1,
+        "parRotations": 7,
+        "capacityTotal": 1,
+        "totalLoad": 1
+      },
+      "automaton": {
+        "id": "GC-AT-1-2",
+        "title": "City Core Activation",
+        "objective": "Guide the unit to the core.",
+        "w": 4,
+        "h": 4,
+        "map": [
+          "....",
+          "....",
+          "....",
+          "...."
+        ],
+        "start": {
+          "x": 0,
+          "y": 0,
+          "dir": 1
+        },
+        "goal": {
+          "x": 3,
+          "y": 3
+        },
+        "timeLimit": 64,
+        "parCommands": 7,
+        "allowLoops": false,
+        "allowConditionals": false
+      }
+    },
+    "3-4": {
+      "warehouse": {
+        "id": "GC-WH-3-4",
+        "title": "Position Recovery",
+        "objective": "Restore the final crate to its station.",
+        "par": 2,
+        "time": 50,
+        "map": [
+          "#####",
+          "#.P.#",
+          "#..C#",
+          "#..T#",
+          "#####"
+        ],
+        "h": 5,
+        "w": 5
+      },
+      "power": {
+        "id": "GC-PL-3-4",
+        "title": "Final Connection",
+        "band": "3-4",
+        "level": 1,
+        "rows": 3,
+        "cols": 3,
+        "timeLimit": 45,
+        "solution": [
+          [
+            2,
+            10,
+            12
+          ],
+          [
+            6,
+            14,
+            9
+          ],
+          [
+            1,
+            3,
+            8
+          ]
+        ],
+        "scramble": [
+          [
+            1,
+            5,
+            12
+          ],
+          [
+            12,
+            7,
+            6
+          ],
+          [
+            2,
+            9,
+            2
+          ]
+        ],
+        "sources": [
+          {
+            "r": 0,
+            "c": 0,
+            "capacity": 1
+          }
+        ],
+        "targets": [
+          {
+            "r": 2,
+            "c": 2,
+            "load": 1
+          }
+        ],
+        "requiredTargets": 1,
+        "parRotations": 10,
+        "capacityTotal": 1,
+        "totalLoad": 1
+      },
+      "automaton": {
+        "id": "GC-AT-3-4",
+        "title": "City Core Activation",
+        "objective": "Guide the unit to the core.",
+        "w": 4,
+        "h": 4,
+        "map": [
+          "....",
+          "..#.",
+          "....",
+          "...."
+        ],
+        "start": {
+          "x": 0,
+          "y": 0,
+          "dir": 1
+        },
+        "goal": {
+          "x": 3,
+          "y": 3
+        },
+        "timeLimit": 64,
+        "parCommands": 7,
+        "allowLoops": false,
+        "allowConditionals": false
+      }
+    },
+    "5-6": {
+      "warehouse": {
+        "id": "GC-WH-5-6",
+        "title": "Position Recovery",
+        "objective": "Restore the final crate to its station.",
+        "par": 3,
+        "time": 50,
+        "map": [
+          "######",
+          "#..T.#",
+          "#..C.#",
+          "#....#",
+          "#...P#",
+          "######"
+        ],
+        "h": 6,
+        "w": 6
+      },
+      "power": {
+        "id": "GC-PL-5-6",
+        "title": "Final Connection",
+        "band": "5-6",
+        "level": 1,
+        "rows": 3,
+        "cols": 3,
+        "timeLimit": 45,
+        "solution": [
+          [
+            4,
+            6,
+            8
+          ],
+          [
+            7,
+            15,
+            12
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "scramble": [
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            7,
+            15,
+            3
+          ],
+          [
+            2,
+            8,
+            8
+          ]
+        ],
+        "sources": [
+          {
+            "r": 0,
+            "c": 0,
+            "capacity": 1
+          }
+        ],
+        "targets": [
+          {
+            "r": 2,
+            "c": 2,
+            "load": 1
+          }
+        ],
+        "requiredTargets": 1,
+        "parRotations": 6,
+        "capacityTotal": 1,
+        "totalLoad": 1
+      },
+      "automaton": {
+        "id": "GC-AT-5-6",
+        "title": "City Core Activation",
+        "objective": "Guide the unit to the core.",
+        "w": 4,
+        "h": 4,
+        "map": [
+          "..#.",
+          "..#.",
+          "....",
+          "...."
+        ],
+        "start": {
+          "x": 0,
+          "y": 0,
+          "dir": 1
+        },
+        "goal": {
+          "x": 3,
+          "y": 3
+        },
+        "timeLimit": 71,
+        "parCommands": 8,
+        "allowLoops": true,
+        "allowConditionals": false
+      }
+    },
+    "7-8": {
+      "warehouse": {
+        "id": "GC-WH-7-8",
+        "title": "Position Recovery",
+        "objective": "Restore the final crate to its station.",
+        "par": 5,
+        "time": 50,
+        "map": [
+          "######",
+          "#.T..#",
+          "#....#",
+          "#..C.#",
+          "#..P.#",
+          "######"
+        ],
+        "h": 6,
+        "w": 6
+      },
+      "power": {
+        "id": "GC-PL-7-8",
+        "title": "Final Connection",
+        "band": "7-8",
+        "level": 1,
+        "rows": 4,
+        "cols": 4,
+        "timeLimit": 54,
+        "solution": [
+          [
+            2,
+            12,
+            6,
+            12
+          ],
+          [
+            6,
+            9,
+            5,
+            5
+          ],
+          [
+            3,
+            14,
+            9,
+            1
+          ],
+          [
+            2,
+            11,
+            10,
+            8
+          ]
+        ],
+        "scramble": [
+          [
+            1,
+            6,
+            3,
+            12
+          ],
+          [
+            3,
+            3,
+            10,
+            10
+          ],
+          [
+            3,
+            7,
+            9,
+            8
+          ],
+          [
+            1,
+            14,
+            5,
+            8
+          ]
+        ],
+        "sources": [
+          {
+            "r": 0,
+            "c": 0,
+            "capacity": 1
+          }
+        ],
+        "targets": [
+          {
+            "r": 3,
+            "c": 3,
+            "load": 1
+          }
+        ],
+        "requiredTargets": 1,
+        "parRotations": 13,
+        "capacityTotal": 1,
+        "totalLoad": 1
+      },
+      "automaton": {
+        "id": "GC-AT-7-8",
+        "title": "City Core Activation",
+        "objective": "Guide the unit to the core.",
+        "w": 5,
+        "h": 5,
+        "map": [
+          ".....",
+          "#...#",
+          "....#",
+          ".....",
+          "....."
+        ],
+        "start": {
+          "x": 0,
+          "y": 0,
+          "dir": 1
+        },
+        "goal": {
+          "x": 4,
+          "y": 4
+        },
+        "timeLimit": 85,
+        "parCommands": 10,
+        "allowLoops": true,
+        "allowConditionals": false
+      }
+    },
+    "9-10": {
+      "warehouse": {
+        "id": "GC-WH-9-10",
+        "title": "Position Recovery",
+        "objective": "Restore the final crate to its station.",
+        "par": 3,
+        "time": 50,
+        "map": [
+          "######",
+          "#...T#",
+          "#..PC#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "h": 6,
+        "w": 6
+      },
+      "power": {
+        "id": "GC-PL-9-10",
+        "title": "Final Connection",
+        "band": "9-10",
+        "level": 1,
+        "rows": 4,
+        "cols": 4,
+        "timeLimit": 45,
+        "solution": [
+          [
+            2,
+            14,
+            14,
+            8
+          ],
+          [
+            2,
+            13,
+            1,
+            4
+          ],
+          [
+            6,
+            11,
+            14,
+            9
+          ],
+          [
+            3,
+            8,
+            3,
+            8
+          ]
+        ],
+        "scramble": [
+          [
+            2,
+            7,
+            13,
+            4
+          ],
+          [
+            4,
+            14,
+            2,
+            8
+          ],
+          [
+            6,
+            11,
+            13,
+            9
+          ],
+          [
+            12,
+            8,
+            3,
+            8
+          ]
+        ],
+        "sources": [
+          {
+            "r": 0,
+            "c": 0,
+            "capacity": 1
+          }
+        ],
+        "targets": [
+          {
+            "r": 3,
+            "c": 3,
+            "load": 1
+          }
+        ],
+        "requiredTargets": 1,
+        "parRotations": 10,
+        "capacityTotal": 1,
+        "totalLoad": 1
+      },
+      "automaton": {
+        "id": "GC-AT-9-10",
+        "title": "City Core Activation",
+        "objective": "Guide the unit to the core.",
+        "w": 5,
+        "h": 5,
+        "map": [
+          ".....",
+          ".....",
+          "##..#",
+          "...#.",
+          "....."
+        ],
+        "start": {
+          "x": 0,
+          "y": 0,
+          "dir": 1
+        },
+        "goal": {
+          "x": 4,
+          "y": 4
+        },
+        "timeLimit": 85,
+        "parCommands": 10,
+        "allowLoops": true,
+        "allowConditionals": true
+      }
+    },
+    "11-12": {
+      "warehouse": {
+        "id": "GC-WH-11-12",
+        "title": "Position Recovery",
+        "objective": "Restore the final crate to its station.",
+        "par": 4,
+        "time": 50,
+        "map": [
+          "#######",
+          "#.....#",
+          "#T....#",
+          "#C....#",
+          "#...P.#",
+          "#.....#",
+          "#######"
+        ],
+        "h": 7,
+        "w": 7
+      },
+      "power": {
+        "id": "GC-PL-11-12",
+        "title": "Final Connection",
+        "band": "11-12",
+        "level": 1,
+        "rows": 5,
+        "cols": 5,
+        "timeLimit": 87,
+        "solution": [
+          [
+            6,
+            8,
+            4,
+            4,
+            4
+          ],
+          [
+            7,
+            8,
+            3,
+            13,
+            5
+          ],
+          [
+            3,
+            10,
+            10,
+            15,
+            9
+          ],
+          [
+            2,
+            12,
+            2,
+            15,
+            8
+          ],
+          [
+            2,
+            11,
+            10,
+            11,
+            8
+          ]
+        ],
+        "scramble": [
+          [
+            12,
+            2,
+            1,
+            8,
+            4
+          ],
+          [
+            11,
+            4,
+            9,
+            7,
+            10
+          ],
+          [
+            12,
+            10,
+            10,
+            15,
+            6
+          ],
+          [
+            2,
+            12,
+            1,
+            15,
+            4
+          ],
+          [
+            8,
+            7,
+            5,
+            7,
+            4
+          ]
+        ],
+        "sources": [
+          {
+            "r": 0,
+            "c": 0,
+            "capacity": 1
+          }
+        ],
+        "targets": [
+          {
+            "r": 4,
+            "c": 4,
+            "load": 1
+          }
+        ],
+        "requiredTargets": 1,
+        "parRotations": 24,
+        "capacityTotal": 1,
+        "totalLoad": 1
+      },
+      "automaton": {
+        "id": "GC-AT-11-12",
+        "title": "City Core Activation",
+        "objective": "Guide the unit to the core.",
+        "w": 6,
+        "h": 6,
+        "map": [
+          "......",
+          "..#...",
+          "......",
+          ".#...#",
+          "..#..#",
+          "...#.."
+        ],
+        "start": {
+          "x": 0,
+          "y": 0,
+          "dir": 1
+        },
+        "goal": {
+          "x": 5,
+          "y": 5
+        },
+        "timeLimit": 99,
+        "parCommands": 12,
+        "allowLoops": true,
+        "allowConditionals": true
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+All Automaton levels have a verified reachable path from start to goal. Build 05 replaces the four Grade 1–2 open-grid levels with distinct obstacle layouts; each parCommands value matches a shortest command sequence using FORWARD/LEFT/RIGHT.\n\nValidated counts:\nA-1-2-1: shortest=10, par=10
+A-1-2-2: shortest=11, par=11
+A-1-2-3: shortest=12, par=12
+A-1-2-4: shortest=13, par=13
+A-3-4-1: shortest=11, par=11
+A-3-4-2: shortest=11, par=11
+A-3-4-3: shortest=12, par=12
+A-3-4-4: shortest=13, par=13
+A-5-6-1: shortest=13, par=13
+A-5-6-2: shortest=12, par=12
+A-5-6-3: shortest=13, par=13
+A-5-6-4: shortest=12, par=12
+A-7-8-1: shortest=14, par=14
+A-7-8-2: shortest=14, par=14
+A-7-8-3: shortest=15, par=15
+A-7-8-4: shortest=14, par=14
+A-9-10-1: shortest=14, par=14
+A-9-10-2: shortest=16, par=16
+A-9-10-3: shortest=16, par=16
+A-9-10-4: shortest=15, par=15
+A-11-12-1: shortest=15, par=15
+A-11-12-2: shortest=16, par=16
+A-11-12-3: shortest=19, par=19
+A-11-12-4: shortest=18, par=18

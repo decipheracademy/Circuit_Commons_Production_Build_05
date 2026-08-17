@@ -1,0 +1,2 @@
+/* Optional transition layer for the next audiovisual pass. */
+.cc-transition{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:#030b14;opacity:0;pointer-events:none;transition:opacity .35s}.cc-transition.show{opacity:1}.cc-transition .pulse{width:90px;height:90px;border:2px solid #61e3ff;border-radius:20px;box-shadow:0 0 50px #61e3ff55;animation:ccpulse 1s infinite alternate}@keyframes ccpulse{to{transform:scale(1.12);box-shadow:0 0 90px #61e3ff99}}
